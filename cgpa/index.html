@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CGPA Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🎓 CGPA Calculator</h1>
+
+    <div id="inputs">
+      <label>Enter Number of Subjects:</label>
+      <input type="number" id="numSubjects" min="1" placeholder="e.g. 5">
+      <button onclick="generateFields()">Add Subjects</button>
+    </div>
+
+    <form id="marksForm" style="display:none;">
+      <div id="subjects"></div>
+      <button type="button" onclick="calculateCGPA()">Calculate CGPA</button>
+    </form>
+
+    <h2 id="result"></h2>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
